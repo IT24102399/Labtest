@@ -1,0 +1,5 @@
+mongodb+srv://jananawishwa69_db_user:kLxmeTFgqNE7lIGd@cluster0.pfkfcnw.mongodb.net/?appName=Cluster0
+
+
+jananawishwa69_db_user
+kLxmeTFgqNE7lIGd
